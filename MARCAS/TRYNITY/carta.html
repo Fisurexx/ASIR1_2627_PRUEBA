@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Carta | TRYNITY</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+<body class="bg-body-tertiary">
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<nav class="navbar navbar-expand-xl navbar-dark bg-dark sticky-top">
+  <div class="container">
+    <a class="navbar-brand fw-bold" href="index.html">TRYNITY</a>
+    <ul class="navbar-nav flex-row flex-wrap gap-2 d-none d-xl-flex">
+        <li class="nav-item"><a class="nav-link" href="index.html">Inicio</a></li>
+        <li class="nav-item"><a class="nav-link" href="local.html">Local</a></li>
+        <li class="nav-item"><a class="nav-link active" aria-current="page" href="carta.html">Carta</a></li>
+        <li class="nav-item"><a class="nav-link" href="fiesta.html">Nochevieja</a></li>
+        <li class="nav-item"><a class="nav-link" href="entradas.html">Entradas</a></li>
+        <li class="nav-item"><a class="nav-link" href="invitado.html">Invitado especial</a></li>
+        <li class="nav-item"><a class="nav-link" href="sobre-nosotros.html">Sobre nosotros</a></li>
+    </ul>
+    <button class="navbar-toggler d-xl-none" type="button" data-bs-toggle="offcanvas"
+            data-bs-target="#menuMovil" aria-controls="menuMovil" aria-label="Abrir menú">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div class="offcanvas offcanvas-end text-bg-dark d-xl-none" tabindex="-1" id="menuMovil"
+         aria-labelledby="tituloMenuMovil">
+      <div class="offcanvas-header">
+        <h5 class="offcanvas-title" id="tituloMenuMovil">TRYNITY</h5>
+        <button type="button" class="btn-close btn-close-white" data-bs-dismiss="offcanvas"
+                aria-label="Cerrar"></button>
+      </div>
+      <div class="offcanvas-body">
+        <ul class="navbar-nav">
+            <li class="nav-item"><a class="nav-link" href="index.html">Inicio</a></li>
+            <li class="nav-item"><a class="nav-link" href="local.html">El local</a></li>
+            <li class="nav-item"><a class="nav-link active" aria-current="page" href="carta.html">Carta</a></li>
+            <li class="nav-item"><a class="nav-link" href="fiesta.html">Nochevieja</a></li>
+            <li class="nav-item"><a class="nav-link" href="entradas.html">Entradas</a></li>
+            <li class="nav-item"><a class="nav-link" href="invitado.html">Invitado especial</a></li>
+            <li class="nav-item"><a class="nav-link" href="sobre-nosotros.html">Sobre nosotros</a></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</nav>
+<main>
+  <header class="bg-dark text-white py-5">
+    <div class="container py-3">
+      <p class="text-warning fw-bold">BRINDA Y DISFRUTA</p>
+      <h1 class="display-3 fw-bold">Nuestra carta</h1>
+      <p class="lead mb-0">Copas, bebidas y algo para picar durante la noche.</p>
+    </div>
+  </header>
+  <section class="container py-5">
+    <div class="row g-4 align-items-center mb-4">
+      <div class="col-lg-7">
+        <h2 class="h2 fw-bold">Bebidas y algo para picar</h2>
+        <p class="lead">Una selección sencilla para acompañar la música y compartir con amigos.</p>
+        <p>Consulta en barra las opciones disponibles de cócteles y combinados.</p>
+      </div>
+      <div class="col-lg-5">
+        <img src="imagenes/bebidas-barra.webp" loading="lazy" class="img-fluid rounded-4 shadow">
+      </div>
+    </div>
+    <div class="row g-4">
+      <div class="col-lg-6">
+        <div class="card h-100 shadow-sm">
+          <div class="card-header bg-dark text-white"><h3 class="h4 mb-0">Bebidas</h3></div>
+          <div class="card-body p-0">
+            <div class="table-responsive">
+              <table class="table table-hover align-middle mb-0">
+                <tbody>
+                  <tr><th scope="row">Caña</th><td class="text-end">2,50 €</td></tr>
+                  <tr><th scope="row">Copa de vino</th><td class="text-end">3,50 €</td></tr>
+                  <tr><th scope="row">Agua</th><td class="text-end">2 €</td></tr>
+                  <tr><th scope="row">Refrescos</th><td class="text-end">3 €</td></tr>
+                  <tr><th scope="row">Cubatas</th><td class="text-end">Desde 7 €</td></tr>
+                  <tr><th scope="row">Cócteles</th><td class="text-end">Desde 6 €</td></tr>
+                  <tr><th scope="row">Chupitos</th><td class="text-end">Desde 3 €</td></tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="col-lg-6">
+        <div class="card h-100 shadow-sm">
+          <div class="card-header bg-dark text-white"><h3 class="h4 mb-0">Para picar</h3></div>
+          <div class="card-body">
+            <img src="imagenes/para-picar.webp" loading="lazy" class="img-fluid rounded-3 mb-3">
+            <div class="d-flex justify-content-between border-bottom py-2 gap-3"><span><strong>Croquetas de jamón</strong><br><small class="text-secondary">6 unidades</small></span><strong class="text-nowrap">9 €</strong></div>
+            <div class="d-flex justify-content-between border-bottom py-2 gap-3"><span><strong>Media ración de croquetas</strong><br><small class="text-secondary">3 unidades</small></span><strong class="text-nowrap">5 €</strong></div>
+            <div class="d-flex justify-content-between py-2 gap-3"><span><strong>Patatas bravas</strong><br><small class="text-secondary">Con salsa brava y alioli</small></span><strong class="text-nowrap">6,50 €</strong></div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="alert alert-secondary mt-4" role="alert">La carta de cócteles y combinados está disponible en barra. Consulta allí las opciones del día.</div>
+  </section>
+</main>
+<footer class="bg-dark text-light mt-5 py-4">
+  <div class="container">
+    <div class="row g-3">
+      <div class="col-md-4"><strong>TRYNITY</strong><p class="mb-0">Tus mejores noches empiezan aquí.</p></div>
+      <div class="col-md-4"><strong>Dirección</strong><p class="mb-0">C. de Maqueda, 138, Latina, 28024 Madrid</p></div>
+      <div class="col-md-4"><strong>Horario</strong><p class="mb-0">23:55 – 05:55</p></div>
+    </div>
+    <hr class="border-secondary">
+    <p class="small text-secondary mb-0">© TRYNITY. Todos los derechos reservados. Sitio web creado por Fisurex.</p>
+  </div>
+</footer>
+</body>
+</html>
